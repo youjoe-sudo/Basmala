@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>السيرة الذاتية — بسملة رضا عبد الوهاب حسن</title>
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root {
+      --bg: #fffaf0;
+      --bg-grad-1: #fdf6e3;
+      --bg-grad-2: #fffaf0;
+      --primary: #c79a3f;
+      --primary-600: #a87f32;
+      --ink: #2f2f2f;
+      --muted: #7a6c54;
+      --card: #ffffff;
+      --ring: rgba(199,154,63,.18);
+      --shadow: 0 10px 30px rgba(199,154,63,.08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: 'Cairo', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(1200px 800px at 80% -10%, var(--bg-grad-1), transparent 60%),
+                  radial-gradient(1000px 700px at -10% 20%, var(--bg-grad-2), transparent 60%),
+                  var(--bg);
+      color: var(--ink);
+      line-height: 1.9;
+    }
+
+    .container {
+      width: min(1100px, 92vw);
+      margin: 40px auto 80px;
+    }
+
+    /* ===== Header ===== */
+    .hero {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 22px;
+      align-items: center;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px;
+      border: 1px solid var(--ring);
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(199,154,63,.07), transparent 60%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .avatar {
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      box-shadow: 0 6px 16px rgba(0,0,0,.08);
+    }
+
+    .hero-title {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-align: right;
+    }
+
+    .name {
+      margin: 0;
+      font-size: clamp(26px, 3.4vw, 36px);
+      font-weight: 800;
+      letter-spacing: .3px;
+    }
+
+    .tagline {
+      margin: 0;
+      color: var(--muted);
+      font-weight: 600;
+      display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: flex-end;
+    }
+
+    .chips {
+      margin-top: 8px;
+      display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end;
+    }
+    .chip {
+      background: rgba(199,154,63,.08);
+      color: var(--primary-600);
+      border: 1px solid var(--ring);
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .download-btn{
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--primary);
+      color: #fff; text-decoration: none;
+      padding: 10px 14px; border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(199,154,63,.24);
+      transition: transform .18s ease, box-shadow .18s ease, background .2s ease;
+      border: 1px solid rgba(255,255,255,.5);
+      cursor: pointer;
+    }
+    .download-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(199,154,63,.28); background: var(--primary-600); }
+    .actions { margin-top: 8px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--primary);
+      color: #fff; text-decoration: none;
+      padding: 10px 14px; border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(199,154,63,.24);
+      transition: transform .18s ease, box-shadow .18s ease, background .2s ease;
+      border: 1px solid rgba(255,255,255,.5);
+      cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(199,154,63,.28); background: var(--primary-600); }
+    .btn.alt { background: #fff; color: var(--primary-600); border-color: var(--ring); box-shadow: var(--shadow); }
+    .btn.alt:hover { background: #fff9f0; }
+
+    /* ===== Layout grid ===== */
+    .grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 24px;
+    }
+
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: 1fr; }
+      .hero { grid-template-columns: 100px 1fr; }
+      .avatar { width: 90px; height: 90px; }
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      border: 1px solid var(--ring);
+      box-shadow: var(--shadow);
+      text-align: right;
+    }
+
+    .card h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+      display: flex; gap: 10px; align-items: center;
+      color: var(--primary-600);
+      justify-content: flex-end;
+    }
+
+    .list { list-style: none; padding: 0; margin: 0; }
+    .list li { padding: 10px 0; border-bottom: 1px dashed #f0e6d2; }
+    .list li:last-child { border-bottom: 0; }
+
+    .pill-list { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+    .pill { background: #fff9f0; border: 1px solid var(--ring); color: #7a5a2b; padding: 7px 10px; border-radius: 10px; font-weight: 700; font-size: 14px; }
+
+    .timeline { position: relative; padding-left: 12px; }
+    .timeline::before { content: ""; position: absolute; left: 1px; top: 4px; bottom: 4px; width: 2px; background: linear-gradient(var(--primary), transparent); border-radius: 2px; }
+    .timeline-item { position: relative; padding: 8px 0 8px 0; }
+    .timeline-item::before { content: ""; position: absolute; left: -1px; top: 14px; width: 10px; height: 10px; background: #fff; border: 2px solid var(--primary); border-radius: 50%; }
+    .timeline strong { color: var(--ink); }
+    .timeline small { color: var(--muted); }
+
+    .socials { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-top: 8px; }
+    .socials a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px; border-radius: 12px; background: #fff9f0; border: 1px solid var(--ring); color: var(--primary-600); text-decoration: none; font-weight: 700; transition: transform .15s ease, background .2s ease; }
+    .socials a:hover { transform: translateY(-2px); background: #fff4e5; }
+    @media (max-width: 560px) { .socials { grid-template-columns: repeat(2, 1fr); } }
+
+    .print { position: sticky; top: 16px; z-index: 9; }
+
+    /* temporary hide-actions class for cleaner PDF (hides action buttons while generating) */
+    .hide-actions .actions,
+    .hide-actions .socials { display: none !important; }
+
+    @media print {
+      body { background: #fff; }
+      .btn.print, .actions .btn { display: none; }
+      .card, .hero { box-shadow: none; border: 1px solid #ddd; }
+      .container { width: 100%; margin: 0; }
+      .grid { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <section class="hero">
+      <img class="avatar" src="photo_2025-08-14_12-01-40.jpg" alt="بسملة رضا عبد الوهاب حسن" onerror="this.src='https://i.imgur.com/0Zf7K8G.png'" />
+      <div class="hero-title">
+        <h1 class="name">بسملة رضا عبد الوهاب حسن</h1>
+        <p class="tagline">17 سنة • طالبة — مهتمة بالتسويق الرقمي، السوشال ميديا، وتحليل البيانات</p>
+        <div class="chips">
+          <span class="chip"><i class="fa-solid fa-users"></i> Teamwork</span>
+          <span class="chip"><i class="fa-solid fa-brain"></i> Leadership</span>
+          <span class="chip"><i class="fa-solid fa-chart-line"></i> Digital Marketing</span>
+          <span class="chip"><i class="fa-solid fa-pen"></i> Content & Design</span>
+        </div>
+        <div class="actions">
+          <a class="btn" href="mailto:basmalarada138@gmail.com"><i class="fa-regular fa-envelope"></i> تواصل عبر الإيميل</a>
+          <a class="btn alt" href="tel:01551529556"><i class="fa-solid fa-phone"></i> اتصل / واتساب</a>
+          <!-- Download PDF button -->
+        <a href="Basmala_Reda_CV.pdf" download class="download-btn">تحميل الـ CV</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <!-- Main column -->
+      <div class="stack">
+        <article class="card">
+          <h2><i class="fa-solid fa-user"></i> ملخص شخصي</h2>
+          <p>
+            أنا بسملة (17 سنة) طالبة في الثانوية — مجتهدة وطموحة، أحب أتعلم وأطوّر من نفسي في التسويق الرقمي والسوشال ميديا وتحليل البيانات. عندي خبرة تدريبية من VITAL وورش عملية مع شركات تسويق محلية، وبسعى ألاقي شغل يساعدني أساند أسرتي وأطوّر مهاراتي العملية في نفس الوقت. بسرعة أتعلم، عندي حس تواصل مرتفع وبفهم طبيعة الشغل بسرعة.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2><i class="fa-solid fa-graduation-cap"></i> التعليم</h2>
+          <ul class="list">
+            <li>المدرسة: الشهيد رضا عاشور الثانوية بنات — المرحلة الثانوية (طالبة حالياً)</li>
+            <li>المنطقة: مغاغة — المنيا</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2><i class="fa-solid fa-screwdriver-wrench"></i> المهارات</h2>
+          <div class="pill-list">
+            <span class="pill">مهارات تواصل</span>
+            <span class="pill">تفكير نقدي</span>
+            <span class="pill">تلخيص وكتابة سريعة</span>
+            <span class="pill">تصميم ومحتوى</span>
+            <span class="pill">خدمة عملاء — رد أونلاين</span>
+            <span class="pill">تحليل بيانات (مستوى مبتدئ)</span>
+            <span class="pill">Microsoft Word / Excel / PowerPoint</span>
+            <span class="pill">مهارات تنظيم وإدارة الوقت</span>
+            <span class="pill">إبداع وفنون وثقافة</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2><i class="fa-solid fa-certificate"></i> الشهادات والدورات</h2>
+          <div class="timeline">
+            <div class="timeline-item"><strong>Advanced Employee Development Course in Innovative Leadership and Strategic Thinking</strong> — Awake Training <small>2025</small></div>
+            <div class="timeline-item"><strong>سلسلة دورات وتدريبات</strong> — VITAL (شهادات إتمام) <small>2025</small></div>
+          </div>
+          <p style="margin-top:10px; color:var(--muted);">
+            متوفرة شهادات إتمام من VITAL، ويمكن إرسال الروابط عند الطلب.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2><i class="fa-solid fa-briefcase"></i> الخبرات العملية والتدريبات</h2>
+          <ul class="list">
+            <li>تعاون مع شركات تسويق محلية: <strong>May Way</strong> — مهام تسويقية ومحتوى.</li>
+            <li>تعاون مع: <strong>Nucery</strong> — دعم في حملات ترويجية ومتابعة تواصل العملاء.</li>
+            <li>ورش عمل: <strong>ورش لينجو استاكس</strong> — تدريب عملي في التصميم والمحتوى.</li>
+            <li>تدريبات صيفية وورش من منصة VITAL — تطوير المهارات الشخصية والمهنية.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2><i class="fa-solid fa-list-check"></i> لماذا تقدمني للوظيفة؟</h2>
+          <p>
+            أنا محتاجة شغل عشان أساعد أسرتي وأخفف عنهم، وفي نفس الوقت أطور من نفسي مهنياً. عندي رغبة قوية في التعلم والتحسين، وبقدر أتعلم أدوات واستراتيجيات التسويق بسرعة. جاهزة للشغل فوراً وبالتدريب المستمر.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2><i class="fa-solid fa-heart"></i> الهوايات والاهتمامات</h2>
+          <div class="pill-list">
+            <span class="pill">القراءة والتلخيص</span>
+            <span class="pill">التصميم وصناعة المحتوى</span>
+            <span class="pill">الفنون والثقافة</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="stack">
+        <article class="card">
+          <h2><i class="fa-solid fa-id-card"></i> معلومات شخصية</h2>
+          <ul class="list">
+            <li><i class="fa-solid fa-user"></i> الاسم: بسملة رضا عبد الوهاب حسن</li>
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:01551529556" style="color:inherit; text-decoration:none;">01551529556</a></li>
+            <li><i class="fa-regular fa-envelope"></i> <a href="mailto:basmalarada138@gmail.com" style="color:inherit; text-decoration:none;">basmalarada138@gmail.com</a></li>
+            <li><i class="fa-solid fa-location-dot"></i> مغاغة — المنيا</li>
+            <li><i class="fa-regular fa-calendar"></i> العمر: 17 سنة</li>
+          </ul>
+          <div class="socials" aria-label="Social Links">
+            <a href="mailto:basmalarada138@gmail.com"><i class="fa-regular fa-envelope"></i> Email</a>
+            <a href="tel:01551529556"><i class="fa-solid fa-phone"></i> Call</a>
+            <a href="#"><i class="fa-solid fa-file-lines"></i> إرسال CV</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2><i class="fa-solid fa-language"></i> اللغات</h2>
+          <ul class="list">
+            <li>العربية — اللغة الأم</li>
+            <li>الإنجليزية — مستوى B1 (جيد)</li>
+            <li>الفرنسية — مستوى تعليمي</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2><i class="fa-solid fa-star"></i> مهارات ناعمة (Soft Skills)</h2>
+          <ul class="list">
+            <li>التواصل الفعال</li>
+            <li>العمل الجماعي</li>
+            <li>إدارة الوقت</li>
+            <li>حل المشكلات</li>
+            <li>القيادة الأساسية</li>
+          </ul>
+        </article>
+      </aside>
+    </div>
+  </div>
+
+
+</body>
+</html>
